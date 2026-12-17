@@ -1,0 +1,143 @@
+@media (max-width: 1110px) {
+  :root { --rim: 20px; --baseline: max(17px, env(safe-area-inset-bottom)); --dock: 64px }
+  header { top: max(14px, env(safe-area-inset-top)) }
+  .dock { padding: 0 10px; gap: 12px }
+  nav button { padding: 0 10px }
+  .sliders { gap: 15px; padding-left: 15px }
+  .slider { width: 110px }
+  .playback { padding-left: 9px }
+  .guidance { gap: 8px }
+}
+@media (max-width: 925px) {
+  .sync { width: 44px; padding: 0 }
+  .sync span { display: none }
+  .tools { padding-left: 8px; margin-left: 8px; gap: 0 }
+  .selection { gap: 7px }
+  .selection .choice { font-size: 12px }
+  .edition { width: 192px }
+  .band { width: 126px }
+  .dock { gap: 9px }
+  nav button { padding: 0 8px; font-size: 12px }
+  .guidance { display: none }
+  .speed { width: 72px }
+}
+@media (max-width: 825px) {
+  :root { --dock: 111px; --panel-y: calc(var(--baseline) + var(--dock) + 12px) }
+  h1 { gap: 10px; letter-spacing: .14em; font-size: 15px }
+  .maker { width: 25px }
+  .selection .choice svg:first-child, .swatch { left: 12px }
+  .selection .choice svg:last-child { right: 10px }
+  .selection select { padding: 0 27px 0 37px }
+  .edition { width: 179px }
+  .band { width: 116px }
+  .dock {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-rows: 44px 44px;
+    align-content: center;
+    gap: 4px 14px;
+    width: min(100%, 505px);
+    padding: 0 12px 5px;
+  }
+  nav { grid-column: 1 / -1; justify-content: space-between }
+  nav button { flex-grow: 1; font-size: 13px }
+  .sliders { padding: 0 0 0 7px; gap: 20px }
+  .slider { flex: 1; width: auto; min-width: 0 }
+  .sliders::before { content: none }
+  .bindings { gap: 16px }
+  .bindings section div { font-size: 12px }
+}
+@media (max-width: 715px) {
+  :root { --rim: 14px }
+  header { flex-wrap: wrap; top: max(9px, env(safe-area-inset-top)); row-gap: 6px }
+  .selection { order: 3; width: 100%; justify-content: center }
+  .selection .choice { flex-grow: 1; max-width: 220px }
+  .tools { padding: 0; margin: 0 }
+  .tools::before { content: none }
+  .instruments { left: 50%; transform: translateX(-50%) }
+  .instruments.expanded { max-height: calc(100dvh - var(--panel-y) - 116px); width: min(332px, 100% - 28px) }
+  .bindings { grid-template-columns: 1fr; gap: 23px; margin-top: 8px }
+  .bindings section div { height: 33px; font-size: 14px }
+  .dialog-body { padding: 13px 22px 20px }
+  .dialog-heading h2 { font-size: 19px }
+}
+@media (max-width: 490px) {
+  :root { --rim: 12px; --baseline: max(12px, env(safe-area-inset-bottom)) }
+  h1 { margin-left: 6px; font-size: 14px }
+  .studio { font-size: 12px }
+  .dock { padding: 0 6px 5px; gap: 4px 9px; border-radius: 19px }
+  nav { gap: 0 }
+  nav button { padding: 0 6px; font-size: 12px; border-radius: 13px }
+  .sliders { gap: 12px }
+  .slider > span { font-size: 11px }
+  .slider small { font-size: 10px }
+  .speed { width: 65px }
+  .speed select { padding: 0 20px 0 3px }
+  .speed svg:last-child { right: 5px }
+  .playback { padding-left: 5px; gap: 0 }
+  .restore { top: max(12px, env(safe-area-inset-top)) }
+}
+@media (max-width: 390px) {
+  .slider:first-child { flex: 1.25 }
+  .sliders { gap: 9px; padding-left: 4px }
+  .slider > span { font-size: 10px }
+  .slider small { font-size: 9px }
+}
+@media (max-width: 365px) {
+  :root { --rim: 8px }
+  h1 { margin-left: 2px; gap: 6px; font-size: 12px; letter-spacing: .1em }
+  .maker { width: 22px }
+  .selection .choice { font-size: 11px }
+  .selection .choice svg:first-child, .swatch { left: 9px }
+  .selection select { padding: 0 23px 0 31px }
+  .tools .round { width: 41px }
+  nav button { padding: 0 4px; font-size: 11px }
+  .slider small { display: none }
+  .speed { width: 60px }
+  .speed select { font-size: 11px }
+  .dock { gap: 4px 6px }
+  .summary { padding: 0 10px; gap: 8px; font-size: 11px }
+  #timing { padding-inline: 11px }
+}
+@media (max-height: 620px) {
+  :root { --baseline: max(8px, env(safe-area-inset-bottom)); --panel-y: calc(var(--dock) + var(--baseline) + 8px) }
+  header { top: max(5px, env(safe-area-inset-top)) }
+  .guidance { display: none }
+  .instruments.expanded { bottom: 8px; max-height: calc(100dvh - 70px); z-index: 5 }
+  .stage::after { opacity: .7 }
+}
+@media (orientation: landscape) and (max-height: 500px) {
+  :root { --rim: 10px; --dock: 53px }
+  header { flex-wrap: nowrap }
+  h1 { font-size: 12px; gap: 7px }
+  .selection { order: unset; width: auto }
+  .selection .choice { width: 162px; flex: none; font-size: 11px }
+  .selection .band { width: 94px }
+  .selection .band svg:first-child { display: none }
+  .selection .band select { padding-left: 15px }
+  .dock { display: flex; width: max-content; padding: 0 6px; gap: 8px; border-radius: 16px }
+  nav button { font-size: 11px; padding: 0 6px }
+  .slider { width: 82px }
+  .slider > span { font-size: 10px }
+  .slider small { display: none }
+  .sliders { gap: 12px; padding-left: 0 }
+  .playback { padding-left: 5px; gap: 0 }
+  .speed { width: 62px }
+  .speed select { font-size: 11px; padding: 0 17px 0 0 }
+  .instruments { left: var(--rim); transform: none }
+  .summary { padding: 0 13px }
+  .instruments:not(.expanded) .summary > :not(svg, .sr) { display: none }
+  .instruments:not(.expanded) .summary { gap: 0 }
+  .instruments:not(.expanded) .summary svg:last-child { display: none }
+}
+@media (orientation: landscape) and (max-height: 500px) and (max-width: 695px) {
+  .slider { width: 56px }
+  nav button { padding: 0 4px }
+  .dock { gap: 5px }
+  h1 span { position: absolute; clip-path: inset(50%) }
+  .tools .round { width: 40px }
+  .selection { margin-left: auto }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; scroll-behavior: auto !important }
+}
